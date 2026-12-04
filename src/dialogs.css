@@ -1,0 +1,33 @@
+/* Every dialog owns its scroll area, including framework and nested dialogs. */
+.el-dialog {
+  --el-dialog-width: min(960px, 94vw);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  max-width: 96vw;
+  max-height: 92vh;
+  max-height: 92dvh;
+  margin: 4vh auto;
+  margin: 4dvh auto;
+  overflow: hidden;
+}
+.el-dialog > .el-dialog__header,
+.el-dialog > .el-dialog__footer { flex: 0 0 auto; }
+.el-dialog > .el-dialog__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+.el-dialog.is-fullscreen {
+  width: 100%;
+  max-width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  max-height: 100dvh;
+  margin: 0;
+}
+
